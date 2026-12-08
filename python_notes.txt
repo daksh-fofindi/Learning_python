@@ -1,0 +1,18 @@
+indentation(space)
+if you are writing if-elif-else statement first you have to put 4 spaces.
+code:
+if(condition1):
+    <statement>
+elif(condition2):
+    <statment>
+else(condition3):
+____<staement>
+  ^
+  |
+indentation of 4
+
+ternery operator(single line)
+<variable> = <value1>if(condition1) else(condition2)<value2>
+<statement1>if(condition1) else(condition2)<statement2>
+cleaver if:
+<variable> = (false_value , true_value) [<condition>]

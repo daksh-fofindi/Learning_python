@@ -16,3 +16,33 @@ ternery operator(single line)
 <statement1>if(condition1) else(condition2)<statement2>
 cleaver if:
 <variable> = (false_value , true_value) [<condition>]
+
+
+concatination : meaning is to add two strings 
+<string 1> + <string 2>
+"hello" + "world" = helloworld
+use \n for new line,   use \t for tab space
+lenth of string:    len(str)
+
+indexing
+str1 = "daksh"
+a = str1[2]
+output: k
+slicing:               used in ML
+str1[1:4] is "aksh"
+str1[ :4] is str1[0:4]
+str1[1: ] is str1[1 : len(str1)]
+also we can do slicing with negative numbers
+_  _  _  _  _  _ >
+0  1  2  3  4  5        positive slicing
+
+<_  _  _  _  _  _
+-6 -5 -4 -3 -2 -1       negative slicing(just count in negative)
+str1[-4:-2] will give "aks"  last one won't be counted
+
+string funtions:
+str.endsWith("er.")    #returns true if the string ends with sub_string
+str.capitalize()       #capitalizes first chareactor
+str.replace(old,new)   #replace all occurences of old with new
+str.find(word)         #returns 1st index of 1st occurence
+str.count("am")        #counts the occurence of sub_string in sting

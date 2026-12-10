@@ -1,5 +1,5 @@
 #here we gonna learn about sets and dictionary
-"""
+
 #taling input from user
 stu1 , sco1 = input("Enter the student name and the score separated by space: ").split()
 sco1 = int(sco1)
@@ -40,7 +40,7 @@ print("The updated dict is :", student)
 upscostu = int(input("Enter the score to update student1's marks: "))
 student.update({"pyscore1:" : upscostu})
 print("The updated dict is: ", student)
-"""
+
 
 #sets
 set1 = set()

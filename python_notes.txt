@@ -1,3 +1,18 @@
+==============NOTE==============
+This python notes is for personal use only
+it is not perfect notes it has only basic topics and methods to remember.
+it is not ment for study purpose it is only for my personal use.
+But if you find this notes useful you can conside this if you like the notes and understand it.
+This python notes is not made for teaching purposes.
+Any act will not be considered as mistake of this notes.
+Thank you
+===============================
+
+
+
+
+
+
 indentation(space)
 if you are writing if-elif-else statement first you have to put 4 spaces.
 code:
@@ -46,3 +61,105 @@ str.capitalize()       #capitalizes first chareactor
 str.replace(old,new)   #replace all occurences of old with new
 str.find(word)         #returns 1st index of 1st occurence
 str.count("am")        #counts the occurence of sub_string in sting
+
+
+*****LIST(array)
+marks = [10,20,65,48,35,72,92]
+len(marks)   #gives lenght of LIST
+a = marks[1] #gives value 1st(index) which is 20 here
+here index starts from same is string, 0,1,2,3,4,5,6,7,8,9....
+we can store the elements of diffrent types together(float,int,str,bool)
+strings are immutabel
+list are mutable
+mutable(able to change)
+in list acessing the element is allowed and changeing it is also allowed,
+whether is string only acessing is aloowed changing is not allowed.
+marks[1] = 10  #now initial value of 20 is chaged by 10
+slicing is also possible same as string slicing
+methods:
+list = [2,1,3]
+list.append(4)              #adds one element at the end [2,1,3,4]
+list.sort()                 #sorts in ascending order [1,2,3]
+#sort returns none value and does changes is original list
+list.sort(reverse=True)     #sorts in decending order
+#also returns none, if there is str then it retuns as per a,b,c,d....x,y,z
+list.reverse()              #reverses the list
+list.insert(index,element)  #inserts a element is index place
+list.remove(element)        #removes element
+list.pop(index)             #removes element at index
+
+
+******Tuples
+a built in data type lets us create immutable sequence of values
+methods:
+tup = (2,1,3,1)
+tup.index(element)   #returns index of the first occurence tup.index(0) is 2
+tup.count(element)   #counts total occurence tup.count(1) is 2. basically counts same element
+
+palindrome: the things which are same if started with front or back
+ex: ma'am      racecar
+    <----      <------
+    ma'am      racecar
+
+
+
+*****Dictionary
+Dictionaryare used to store data values in key:value pairs
+they are unordered, mutable(changeable) & don't allow duplicate keys
+dict = {
+    "key" : "value",
+    "name" : "daksh",
+    "marks" : 91,
+    "subjects" : ["python" , "C"],
+}
+to print 
+print(dict["name"])
+dict["name"] = "field marshal manek shaw"  #updates value of key
+#or overwrite
+ 
+ nested diactionary
+ student = {
+    "name" : "daksh",
+    "subject" : {
+        "phy" : 90,
+        "chem" : 86,
+        "math" : 80
+    }
+ } 
+ print(student["subject"])         #prints all subject
+ print(student["subject"]["chem"]) #prints chem marks
+
+ methods:
+ myDict.keys()           #returns all teh keys
+ myDict.values()         #returns all the values
+ myDict.items()          #returns all teh (key,val) pairs as Tuples
+ myDict.get("key")       #returns the key according to the value
+ myDict.update(newDict)  #inserts specified items to the dictionary  newDict is format of ({_____})
+
+
+
+ *****sets 
+ set is the collection of the unordered and unique items
+ each element in the set must be unique and immuatable
+
+ nums = {1,2,3,4}
+ set2 = {1,2,2,2}
+ #repeated elements stored only once , so it resolved to {1,2}
+ #it can be random print 
+ null_set = set()
+
+
+methods:
+set.add(element)    #adds an element
+set.remove(element) #removes an element
+set.clear()         #empties the set
+set.pop()           #removes a random value
+
+set is muttabel but it's elements are immutabel
+list cannot be added beacuse it can change
+immutable value can be added beacuse it has hash value
+mutable cannot be added 
+
+set.union(set2)        #combines both set value & returns new(symbol:   U)
+generates new set and does not change the original set
+set.intersection(set2) #combines common values & returns new(symbol :   ∩)

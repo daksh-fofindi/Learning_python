@@ -1,4 +1,3 @@
-"""
 #in this code we gonna learn about list and tuples 
 alti = list(map(int, input("Enter the values of altitude separated by space: ").split()))
 
@@ -30,7 +29,7 @@ print("The burn duration is: ", rocket_data[2], "s")
 print("The battery voltage is: ", rocket_data[3], "V")
 weight = rocket_data[0]*9.81
 print("The weight of the rocket is: ", weight, "N")
-"""
+
 
 #check if list is pelindrome or not
 p_list = list(map(int, input("Enter the list to check if list is pelindrome or not: ").split()))

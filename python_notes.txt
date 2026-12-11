@@ -163,3 +163,118 @@ mutable cannot be added
 set.union(set2)        #combines both set value & returns new(symbol:   U)
 generates new set and does not change the original set
 set.intersection(set2) #combines common values & returns new(symbol :   ∩)
+
+
+******LOOPS
+loops are used to reapeat instructions
+there are two loop
+    while loop
+    for loop
+
+syntax:
+while condition :
+    #commands
+
+conditions should be also fasle at some time beacuse only True will givi infinite loop
+and loop will never end
+
+ex: count = 1
+while count<=5
+    print("hello world")
+    count += 1
+
+variable taling(caount,x,y,i,j,k) are called iterator
+and execution of loop is called iteration
+infinite loops are very dangerous because it halts the program
+
+===break and continue
+break: used to terminate the loop when encountered
+continue: terminates the execution in the current iteration & continues executio of the loop with next iteration
+i = 0
+while i<=5
+    if(i==3):
+        i+=1
+        continue
+    print(i)
+    i+=1               #o/p: 0 1 2 4 5
+
+continue acts as skip. it skips the below commands and goes for loop condition
+
+
+
+for loop"
+-> for loops are used for sequential travversal. for traversing list", string, tuples etc...
+for el in list:
+    #some work
+
+for el in list:
+    #some work
+else: 
+    #SOME WORK WHEN LOOP ENDS
+
+
+*****range
+range fuction returns a sequence of numbers, string from 0 by default,
+and inccrements by 1 by default and stops before a specified number.
+range(start?, stop, step?)   #here ?=optional
+
+for el in range(5):
+    print(el)
+
+for el in range(1,5):
+    print(el)
+
+for el in range(1,5,2):
+    print(el)
+
+if loop is have to make and we have to do no operation,
+we write    pass    in the loop
+
+for el in list:
+    pass
+
+
+
+********funtions
+if something is reapeating it is called redudent
+redudent meaning reapeating
+redudent code is sign of bad coder 
+def fun_name(parameter1, parameter2)
+    #some work
+    return value
+
+fun_name(argument1, argument2)   #function call
+
+input = parameter ///// output = argument
+there are two types of funtions
+1. built in funtions
+    print()
+    len()
+    type()
+    range() etc...
+
+2. User defined functions
+
+default parameter: assigning a default value to parameter,
+                    , which is used when no arguamnet is passed
+
+
+
+******Recursion
+Recursion is the thing when fuction calls itself inside itself
+when function calls itself repeatedly
+we write return when we want to stop Recursion and we return layer by layer
+thi type of function is called recussive function
+like loops have stooping condition(if con.) same recussive function has base case(if con.)
+when we call function in itslef we encounter call stack.
+call stack is the layer by layer calling of function. _______layer1       |~
+                                                      _______layer2       |   call stack
+                                                      _______layer3 ...   |_
+
+|          |
+|          |
+|__________|
+|__________| function call 3
+|__________| function call 2
+|__________| function call 1    this is call stacking
+

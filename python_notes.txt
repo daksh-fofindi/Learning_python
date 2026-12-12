@@ -278,3 +278,46 @@ call stack is the layer by layer calling of function. _______layer1       |~
 |__________| function call 2
 |__________| function call 1    this is call stacking
 
+
+
+
++***** I/O files in python
+open read and close files
+we have to open a file before reading or writing
+
+f = open("File_name" , "mode")
+data = f.read()
+print(data)
+f.close()        <--- always close your file
+
+chareactor                            meaning
+'r'       --> open for reading(default)
+'w'       --> open for writing, truncating file first, truncating means overwrite
+'x'       --> create a new file and open it for writing
+'a'       --> open for writing appending to the end of the file if it exist
+'b'       --> binary mode
+'t'       --> text mode(default)
+'+'       --> open disk file for updating(read and write)
+this have + charectors too just you have to see pointers and either truncationg or not
+
+file.read()  #reads entire file. you can also put value in bracket
+data = readline()  #reads one line at a time
+
+f = open("File_name" , "w")
+data = f.write("this is new line")              #overwrite
+
+f = open("File_name" , "a")
+data = f.write("this is new line")              #append adds new line at the end
+
+with open("demo.txt" , "r") as f:
+    dats = f.read                               #other method to write
+
+deleting a file using os module
+module(like a code libarary) is a file written by another programmer that generally has a functions we can use.
+for dwonloading external modules
+pip install <module_name>
+pip stands for Package Installer for Python
+
+to delete the file we have to import os module
+import os
+os.remove("file_name")

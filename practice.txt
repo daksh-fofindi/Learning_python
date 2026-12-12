@@ -1,0 +1,5 @@
+Hi everyone
+We are learning file i/o 
+using python
+Thank you
+ very much

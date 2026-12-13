@@ -77,3 +77,29 @@ def get_marks(self):
 s1 = Student("daksh")
 s1.hello
 print(s1.get_marks())
+
+
+***static methods
+methods that don't use the self parameter(work at class level)
+class Student:
+    @staticmethod   #decorator
+    def collage():
+        print("ABC collage")
+*Decorators allow us to wrap another function in order to
+extend the behaviour of the wrapped function, without
+permanently modifying it.
+
+decorator takes function and gives function back with converting
+
+
+========OOPS PILLARS===========
+1. Abstraction
+2. Encapsulation
+3. Inheritance
+4. polymorphism
+
+1. Abstraction:
+    hiding the implementation details of a class and body showing the essential features to the user
+2. Encapsulation:
+    Wrapping data and related function into single unit(object)(capsule)
+    

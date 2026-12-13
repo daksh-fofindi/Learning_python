@@ -1,0 +1,79 @@
+==============NOTE==============
+This python notes is for personal use only
+it is not perfect notes it has only basic topics and methods to remember.
+it is not ment for study purpose it is only for my personal use.
+But if you find this notes useful you can conside this if you like the notes and understand it.
+This python notes is not made for teaching purposes.
+Any act will not be considered as mistake of this notes.
+Thank you
+===============================
+
+
+
+
+
+
+This is a saperate python notes for OOPS
+Object Oriented Programming System
+
+to map with real world scenarios, we started using objects in code
+this is called Object Oriented Programming
+
+******class and object in python
+class is a blueprint for creating objects
+class Student:      #class name starts with capital letter
+    name = "karan aujla"
+
+#creating object(instance)
+s1 = Student()
+print(s1.name)
+
+__init__ function
+constructor 
+all classes have a function called __init__() , which is always executed when the object is being initiated
+#creating class                     #creating object
+class Student:                       s1 = Student("Daksh")
+    def __init__(self, fullname):    print(s1.name)
+        self.name = fullname
+*The self parameter is the refrence
+ to the current instance of the class,
+ and is used to acceess variables that
+ belongs to the class.
+
+ex: 
+class Student:
+    collage_name = "hii"                     #store here if each object has same parameter
+    def __init__(self, name, marks):         #store here if each object has diffrent parameter(defining constructor)
+        self.name = name
+        self.marks = marks
+        print("adding student to database")
+
+s1 = Student("daksh", 97)
+print(s1.name, s1.marks)
+
+s2 = Student("rudra", 90)
+print(s2.name, s2.marks)
+print(s2.collage_name)
+
+class & instance attributes
+class.attr   #comman for all objects
+obj.attr     #diffrent for all objects
+obj.attr > class.attr
+we write by putting . self.name, this suggest that name attr is diffrent for each object
+
+***methods:
+methods are the functions that belong to objects(working of...)
+class Student:
+    def __init__(self, name, marks):
+        self.name = name
+        self.marks = marks
+
+def hello(self):
+    print("hello", self.name)
+
+def get_marks(self):
+    return self.marks
+
+s1 = Student("daksh")
+s1.hello
+print(s1.get_marks())

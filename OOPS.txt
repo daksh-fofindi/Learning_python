@@ -103,3 +103,17 @@ decorator takes function and gives function back with converting
 2. Encapsulation:
     Wrapping data and related function into single unit(object)(capsule)
     
+***del keyword
+used to delete object properties or object itslef
+del s1.name
+del s1
+
+Private(like) attributes & methods
+conceptual implementations in python
+private attributes & methods are ment to be used only within the class and are not
+accessible from outside the class.
+public and private
+public are available outside the class and private variables only availabe inside the class
+password, acc no are need to be private else security reasons
+>to make any attributes private just put __ before attributes
+self.__password = password

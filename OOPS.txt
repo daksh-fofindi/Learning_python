@@ -188,4 +188,6 @@ a - b   #subtraction      a.__sub__(b)
 a * b   #multiplication   a.__mul____(b)      #4 times _
 a / b   #division         a.__truediv____(b)
 a % b   #addition         a.__mod____(b)
+a > b   #greater than     a.__gt__(b)
+a < b   #less than        a.__lt__(b)
 dunder function means double underscore(__) functions

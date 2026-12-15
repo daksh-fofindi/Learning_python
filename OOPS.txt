@@ -117,3 +117,75 @@ public are available outside the class and private variables only availabe insid
 password, acc no are need to be private else security reasons
 >to make any attributes private just put __ before attributes
 self.__password = password
+
+3. Inheritance:
+    when one class(child/derived) derives the properties & methods of another class(parent/base)
+    class Car:
+        .....
+    class BmwCar(car):
+        .....
+ex: 
+class Car:
+    @staticmethod
+    def start():
+        print("car started")
+
+class BmwCar(car):
+    def __init__(self, name):
+        self.name = name
+
+car1 = BmwCar("M5")
+
+print(car1.start())
+
+we categarize Inheritance by 3 types
+1. single Inheritance
+2. multi-level Inheritance
+3. multiple Inheritance       #class C(class_a, class_b):
+
+
+**super methods
+super() method is used to accsess methods of the parent class.
+if we write super we are inheriting(callign) parent class attributes
+super().__init__(type)
+
+
+class method:
+a class method is bound to the class and receives the class as an implicit first argument
+note - static method can't accsess or modify class state and generally for utility
+ex.
+class Student:
+    @classmethod    #decorator
+    def collage(cls):
+        pass
+
+object we want to change in attr of class
+self.__class__.name = name
+ 
+ @classmethod
+ def changename(cls, name):  #here any attr(here cls) refers to class not self
+    cls.name =name 
+
+****property decorator
+we use @property decorator on any method in the class to use the method as a property
+converting function to attributes can be done using property
+ex.
+@property
+def per(self):
+    return str((self.phy + self.chem + self.math)/3) + "%"
+
+print(stu1.per)    #doesnt have to call any extra method
+
+HomeWork: @getter , @setter
+
+
+
+4. polymorphism: operator overloading
+when the same operator is allowed to have diffrent meaning according to the context.
+operators and dunder functions
+a + b   #addition         a.__add__(b)
+a - b   #subtraction      a.__sub__(b)
+a * b   #multiplication   a.__mul____(b)      #4 times _
+a / b   #division         a.__truediv____(b)
+a % b   #addition         a.__mod____(b)
+dunder function means double underscore(__) functions
